@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexcent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <img class="logo__img" src="img/logo.svg" alt="Nexcent">
+            </a>
+
+            <nav class="header__nav">
+                <a href="#" class="header__link">Home</a>
+                <a href="#" class="header__link">Service</a>
+                <a href="#" class="header__link">Feature</a>
+                <a href="#" class="header__link">Product</a>
+                <a href="#" class="header__link">Testimonial</a>
+                <a href="#" class="header__link">FAQ</a>
+            </nav>
+
+            <div class="header__buttons">
+                <a href="#" class="btn btn--login">Login</a>
+                <a href="#" class="btn btn--signup">Sign up</a>
+            </div>
+
+            <button class="header__burger" id="burgerBtn" type="button" aria-label="Open menu">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__top">
+            <a href="#" class="logo">
+                <img class="logo__img" src="img/logo.svg" alt="Nexcent">
+            </a>
+            <button class="mobile-menu__close" id="closeBtn" type="button" aria-label="Close menu">&times;</button>
+        </div>
+        <nav class="mobile-menu__nav">
+            <a href="#" class="mobile-menu__link">Home</a>
+            <a href="#" class="mobile-menu__link">Service</a>
+            <a href="#" class="mobile-menu__link">Feature</a>
+            <a href="#" class="mobile-menu__link">Product</a>
+            <a href="#" class="mobile-menu__link">Testimonial</a>
+            <a href="#" class="mobile-menu__link">FAQ</a>
+        </nav>
+        <div class="mobile-menu__buttons">
+            <a href="#" class="btn btn--login btn--full">Login</a>
+            <a href="#" class="btn btn--signup btn--full">Sign up</a>
+        </div>
+    </div>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <h1 class="hero__title">Lessons and insights <span class="hero__title-accent">from 8 years</span></h1>
+                    <p class="hero__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum nisi aliquet volutpat pellentesque volutpat est.</p>
+                    <a href="#" class="btn btn--green hero__btn">Register</a>
+                </div>
+                <div class="hero__image">
+                    <img class="hero__img" src="img/Illustration.png" alt="Illustration">
+                </div>
+            </div>
+        </section>
+
+        <section class="clients">
+            <div class="container">
+                <h2 class="clients__title">Our Clients</h2>
+                <p class="clients__subtitle">We have been working with some Fortune 500+ clients</p>
+                <div class="clients__logos">
+                    <img class="clients__logo" src="img/clients-logo-1.svg" alt="Client 1">
+                    <img class="clients__logo" src="img/clients-logo-2.svg" alt="Client 2">
+                    <img class="clients__logo" src="img/clients-logo-3.svg" alt="Client 3">
+                    <img class="clients__logo" src="img/clients-logo-4.svg" alt="Client 4">
+                    <img class="clients__logo" src="img/clients-logo-5.svg" alt="Client 5">
+                    <img class="clients__logo" src="img/clients-logo-6.svg" alt="Client 6">
+                </div>
+            </div>
+        </section>
+
+        <section class="community">
+            <div class="container">
+                <h2 class="community__title">Manage your entire community<br>in a single system</h2>
+                <p class="community__subtitle">Who is Nextcent suitable for?</p>
+                <div class="community__cards">
+                    <div class="card">
+                        <div class="card__icon">
+                            <img class="card__icon-img" src="img/manage-1.svg" alt="Membership Organisations">
+                        </div>
+                        <h3 class="card__title">Membership Organisations</h3>
+                        <p class="card__text">Our membership management software provides full automation of membership renewals and payments</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">
+                            <img class="card__icon-img" src="img/manage-2.svg" alt="National Associations">
+                        </div>
+                        <h3 class="card__title">National Associations</h3>
+                        <p class="card__text">Our membership management software provides full automation of membership renewals and payments</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">
+                            <img class="card__icon-img" src="img/manage-3.svg" alt="Clubs & Groups">
+                        </div>
+                        <h3 class="card__title">Clubs &amp; Groups</h3>
+                        <p class="card__text">Our membership management software provides full automation of membership renewals and payments</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__logo">
+                    <a href="#">
+                        <img class="footer__logo-img" src="img/logo-white.svg" alt="Nexcent">
+                    </a>
+                </div>
+
+                <div class="footer__links">
+                    <div class="footer__col">
+                        <h4 class="footer__title">Company</h4>
+                        <ul class="footer__list">
+                            <li class="footer__item"><a href="#" class="footer__link">About us</a></li>
+                            <li class="footer__item"><a href="#" class="footer__link">Blog</a></li>
+                            <li class="footer__item"><a href="#" class="footer__link">Contact us</a></li>
+                            <li class="footer__item"><a href="#" class="footer__link">Pricing</a></li>
+                            <li class="footer__item"><a href="#" class="footer__link">Testimonials</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__col">
+                        <h4 class="footer__title">Support</h4>
+                        <ul class="footer__list">
+                            <li class="footer__item"><a href="#" class="footer__link">Help center</a></li>
+                            <li class="footer__item"><a href="#" class="footer__link">Terms of service</a></li>
+                            <li class="footer__item"><a href="#" class="footer__link">Legal</a></li>
+                            <li class="footer__item"><a href="#" class="footer__link">Privacy policy</a></li>
+                            <li class="footer__item"><a href="#" class="footer__link">Status</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer__subscribe">
+                    <h4 class="footer__title">Stay up to date</h4>
+                    <form class="footer__form" action="#">
+                        <input class="footer__input" type="email" placeholder="Your email address" required>
+                        <button class="footer__submit" type="submit" aria-label="Send">
+                            <img src="img/send.png" alt="Send">
+                        </button>
+                    </form>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social-link" aria-label="Pinterest">
+                            <img src="img/contact-1.png" alt="Pinterest">
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Dribbble">
+                            <img src="img/contact-2.png" alt="Dribbble">
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter">
+                            <img src="img/contact-3.png" alt="Twitter">
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="YouTube">
+                            <img src="img/contact-4.png" alt="YouTube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">Copyright &copy; 2020 Nexcent ltd. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
